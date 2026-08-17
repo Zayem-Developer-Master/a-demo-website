@@ -1,0 +1,148 @@
+*{
+    font-family: sans-serif;
+}
+
+body{
+    
+    background-color: #ebd1af;
+}
+
+.head{
+    text-align: center;
+    font-size: 30px;
+    color: darkgoldenrod;
+}
+button{
+    float: right;
+    font-size: 18px;
+    border-radius: 8px;
+    background-color: #2799ad;
+    color: whitesmoke;
+}
+
+button:hover{
+    background-color: #2fc9c9da;
+    color: whitesmoke;
+}
+
+.navi{
+    text-align: right;
+    font-size: 20px;
+    border-radius: 50px;
+    margin-right:90px;
+}
+
+.anc{
+    padding: 10px;
+    text-decoration: none;
+}
+
+.anc:hover{
+    color: blue;
+}
+
+
+.anc2{
+    padding-bottom: 20px;
+    text-decoration: none;
+    font-size: 20px;
+}
+.anc2:hover{
+    color: blue;
+}
+
+.asi{
+    border: 5px solid cadetblue;
+    border-radius: 12px;
+    display: inline-block;
+    padding-right: 15px;
+    padding-bottom: 15px;
+}
+
+.box{
+    background-color: #c4a683;
+}
+
+.wel{
+    text-align: center;
+    font-size: 40px;
+}
+.box section h4{
+    text-align: center;
+    font-size: 30px;
+    color: wheat;
+}
+.box section{
+    border: 5px dashed #91816f;
+}
+.box2{
+    background-color: #c4a683;
+    display: inline-block;
+    text-align: center;
+    margin-left: 100px;
+    padding: 20px;
+    border: 5px dashed #91816f;
+}
+
+.box2 pre{
+    color: azure;
+}
+.box2 pre:hover{
+    color: #dcf5f5;
+}
+.foot {
+    border: 5px dashed #aa9680;
+    background-color: #c5ab8d;
+    margin-bottom: 0;
+    padding-left: 20px;
+}
+.box section p {
+    color: azure;
+    font-size: 20px;
+}
+.foot h1{
+    text-align: center;
+}
+.foot form{
+    background-color: #fafafa9f;
+    display: inline-block;
+     margin-left: 100px;
+     margin-right: 100px;
+    padding: 20px;
+    font-size: 35px;
+    border: 5px solid #fff;
+    border-radius: 10px;
+}
+.foot label{
+    font-size: 20px;
+    color: #ffb7a2;
+
+}
+.foot input{
+    font-size: 25px;
+    border-radius: 10px;
+    background-color: #ffffff98;
+    color: red;
+}
+.foot input:hover{
+    background-color: #fff;
+}
+.foot .message{
+        font-size: 25px;
+    border-radius: 10px;
+    background-color: #ffffffa9;
+}
+.foot .message:hover{
+    background-color: #ffffffa9;
+}
+.foot .sub{
+     font-size: 25px;
+    border-radius: 10px;
+    background-color: #12c7c7;
+    color: #fff;
+}
+
+.foot .sub:hover{
+    background-color: #12c7c79a;
+    color: #fff;
+}
